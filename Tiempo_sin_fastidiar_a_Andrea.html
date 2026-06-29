@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiempo sin fastidiar a Andrea</title>
+<style>
+body{margin:0;background:#101820;color:#fff;font-family:Arial;display:flex;justify-content:center;align-items:center;height:100vh}
+.card{background:#1b2735;padding:32px;border-radius:18px;text-align:center;box-shadow:0 0 18px rgba(0,0,0,.4)}
+h1{color:#6CFF8F}#c{font-size:2rem;line-height:1.5}.f{margin-top:20px;color:#bbb}
+</style></head><body><div class="card"><h1>⏳ Tiempo sin fastidiar a Andrea</h1><div id="c"></div><div class="f">Inicio: Viernes 26 de junio de 2026 · 16:38</div></div>
+<script>
+const inicio=new Date("2026-06-26T16:38:00");
+function a(){let d=new Date()-inicio;
+let dias=Math.floor(d/86400000),h=Math.floor(d/3600000)%24,m=Math.floor(d/60000)%60,s=Math.floor(d/1000)%60;
+document.getElementById("c").innerHTML=`${dias} días<br>${h} horas<br>${m} minutos<br>${s} segundos`;}
+a();setInterval(a,1000);
+</script></body></html>
